@@ -1,0 +1,1199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b9dbb9;
+}
+
+header {
+    background-color: #2E7D32;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    position: relative;
+    z-index: 10;
+}
+
+nav {
+    position: relative;
+    z-index: 10;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 28px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(243, 241, 241);
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #FFD54F;
+}
+
+/* Dark overlay for white text */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.25)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.hero {
+    height: 90vh;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url("https://www.andbeyond.com/wp-content/uploads/sites/5/Ceylon-Tea-Trails-Hatton-Lake.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-image 1s ease-in-out;
+
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2E7D32;
+    color: white;
+
+    padding: 12px 30px;
+
+    margin: 10px;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #4CAF50;
+    transform: translateY(-5px);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+.about {
+    padding: 80px 40px;
+}
+
+
+.about-container {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 50px;
+
+}
+
+.about-image img {
+
+    width: 450px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+.about-content {
+
+    flex: 1;
+
+}
+
+
+.about-content h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 20px;
+
+}
+
+
+.about-content p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+
+}
+
+/* Video Section */
+.video-section {
+    padding: 60px 10%;
+    text-align: center;
+    background: #b9dbb9;
+}
+
+.video-section h2 {
+    font-size: 2rem;
+    color: #2c5e3f;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.video-container video {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.video-section p {
+    margin-top: 20px;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* Quick Facts Section */
+
+.facts {
+
+    padding: 80px 40px;
+
+    text-align: center;
+
+}
+
+
+.facts h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 40px;
+
+}
+
+.facts-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+}
+
+.fact-card {
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+
+}
+
+.fact-card h3 {
+
+    color: #2E7D32;
+
+    margin-bottom: 15px;
+
+}
+
+.fact-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+/* Featured Places Section */
+
+.places {
+
+    padding: 80px 40px;
+
+    background-color: #f8fff8;
+
+    text-align: center;
+
+}
+
+
+.places h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 40px;
+
+}
+
+.places-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+}
+
+.place-card {
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    transition: 0.3s;
+
+}
+
+.place-card img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+}
+
+.place-content {
+
+    padding: 20px;
+
+}
+
+
+.place-content h3 {
+
+    color: #2E7D32;
+
+    margin-bottom: 10px;
+
+}
+
+
+.place-content p {
+
+    line-height: 1.6;
+
+}
+
+.place-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+/* Gallery Preview Section */
+
+.gallery-preview {
+
+    padding: 80px 40px;
+
+    text-align: center;
+
+}
+
+
+.gallery-preview h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 40px;
+
+}
+
+.gallery-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+.gallery-item {
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+}
+
+
+.gallery-item img {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+
+}
+
+.gallery-item img:hover {
+
+    transform: scale(1.1);
+
+}
+
+/* Geo Portal Section */
+
+.geo-section {
+
+    padding: 80px 40px;
+
+    background-color: #a4b8cf;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+
+.geo-content {
+
+    max-width: 800px;
+
+    margin: auto;
+
+}
+
+
+.geo-content h2 {
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.geo-content p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+
+}
+
+.geo-section .btn {
+
+    background-color: white;
+
+    color: #1565C0;
+
+}
+
+
+.geo-section .btn:hover {
+
+    background-color: #FFD54F;
+
+    color: black;
+
+}
+
+/* Footer */
+
+footer {
+
+    background-color: #1B5E20;
+
+    color: white;
+
+    padding: 50px 40px 20px;
+
+}
+
+
+.footer-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 40px;
+
+}
+
+
+footer h3 {
+
+    margin-bottom: 20px;
+
+}
+
+
+footer p {
+
+    line-height: 1.6;
+
+}
+
+.footer-links ul {
+
+    list-style: none;
+
+}
+
+
+.footer-links li {
+
+    margin-bottom: 10px;
+
+}
+
+
+.footer-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+}
+
+
+.footer-links a:hover {
+
+    color: #FFD54F;
+
+}
+
+.footer-bottom {
+
+    text-align: center;
+
+    margin-top: 40px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.3);
+
+}
+
+/* Inner Page Banner */
+
+.page-banner {
+
+    height: 40vh;
+
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("https://images.pexels.com/photos/1125776/pexels-photo-1125776.jpeg?cs=srgb&dl=forest-grass-green-1125776.jpg&fm=jpg");
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+
+.page-banner h2 {
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.page-banner p {
+
+    font-size: 20px;
+
+}
+
+/* About Details Section */
+
+.about-details {
+
+    padding: 70px 40px;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+
+.about-box {
+
+    background-color: white;
+
+    padding: 30px;
+
+    margin-bottom: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.about-box h2 {
+
+    color: #2E7D32;
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.about-box p {
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 10px;
+
+}
+
+/* Culture Page */
+
+.culture-details {
+
+    padding: 70px 40px;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+}
+
+
+.culture-card {
+
+    background-color: white;
+
+    padding: 30px;
+
+    margin-bottom: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.culture-card img{
+    padding: 10px; 
+    
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+}
+.culture-card h2 {
+
+    color: #2E7D32;
+
+    margin-bottom: 15px;
+
+}
+
+
+.culture-card p {
+
+    line-height: 1.8;
+
+    font-size: 17px;
+
+}
+
+/* Places Page */
+
+.places-page {
+
+    padding: 80px 40px;
+
+    text-align: center;
+
+}
+
+
+.places-page h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 40px;
+
+}
+
+
+.places-page .places-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+
+.places-page .place-card {
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    transition: 0.3s;
+
+}
+
+
+.places-page .place-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+.places-page .place-card img {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+}
+
+
+.places-page .place-content {
+
+    padding: 20px;
+
+}
+
+
+.places-page .place-content h3 {
+
+    color: #2E7D32;
+
+    margin-bottom: 10px;
+
+}
+
+
+.places-page .place-content p {
+
+    line-height: 1.6;
+
+}
+
+/* Services Page */
+
+.services-page {
+
+    padding: 80px 40px;
+
+    text-align: center;
+
+}
+
+
+.services-page h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 40px;
+
+}
+
+
+.services-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+
+.service-card {
+
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+
+}
+
+
+.service-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+.service-card h3 {
+
+    color: #1565C0;
+
+    margin-bottom: 15px;
+
+}
+
+
+.service-card p {
+
+    line-height: 1.7;
+
+}
+
+/* Gallery Page */
+
+
+.gallery-page {
+
+    padding: 80px 40px;
+
+    text-align: center;
+
+}
+
+
+.gallery-page h2 {
+
+    font-size: 40px;
+
+    color: #2E7D32;
+
+    margin-bottom: 40px;
+
+}
+
+
+.gallery-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.gallery-box {
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+}
+
+
+.gallery-box img {
+
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+
+}
+
+
+.gallery-box img:hover {
+
+    transform: scale(1.1);
+
+}
+
+/* Geo Portal */
+
+
+.map-section {
+
+    padding: 70px 40px;
+
+    text-align:center;
+
+}
+
+
+.map-section h2 {
+
+    color:#1565C0;
+
+    font-size:40px;
+
+    margin-bottom:30px;
+
+}
+
+
+.map-box {
+
+    max-width:1000px;
+
+    margin:auto;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+
+.geo-data {
+
+    padding:70px 40px;
+
+    text-align:center;
+
+}
+
+
+.geo-data h2 {
+
+    color:#1565C0;
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+}
+
+
+.geo-container {
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.geo-card {
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.geo-card h3 {
+
+    color:#1565C0;
+
+}
+
+/*CONTACT PAGE*/
+.contact-section {
+
+    padding:80px 40px;
+
+}
+
+.contact-container {
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+}
+
+.contact-info,
+.contact-form {
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.contact-info h2,
+.contact-form h2 {
+
+    color:#1565C0;
+
+    margin-bottom:20px;
+
+}
+
+.contact-info p {
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+
+}
+
+.contact-form label {
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+    font-size:16px;
+
+}
+
+.contact-form textarea {
+
+    height:130px;
+
+    resize:none;
+
+}
+
+.contact-form button {
+
+
+    margin-top:20px;
+
+    padding:12px 30px;
+
+    background:#1565C0;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+
+}
+
+.contact-form button:hover {
+
+
+    background:#0D47A1;
+
+
+}
+/*FAQ SECTION*/
+
+.faq-section {
+
+
+    padding:80px 40px;
+
+    background:#b9dbb9;
+
+    text-align:center;
+
+
+}
+
+.faq-section h2 {
+
+
+    font-size:40px;
+
+    color:#1565C0;
+
+    margin-bottom:40px;
+
+
+}
+
+.faq-container {
+
+
+    max-width:1000px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+
+}
+
+.faq-box {
+
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+
+}
+
+.faq-box h3 {
+
+
+    color:#2E7D32;
+
+    margin-bottom:15px;
+
+
+}
+
+.faq-box p {
+
+
+    line-height:1.7;
+
+
+}
